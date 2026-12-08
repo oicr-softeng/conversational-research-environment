@@ -45,6 +45,16 @@ A pin of `main` follows the newest commit instead, and a clone then reads its wo
     - A server not flagged `containsOnlyOpenData` is the only server in its conversation. Host-core enforces this, and nothing may bypass it.
     - Events are plain data, with no class instances or functions, so they cross Electron's IPC boundary and save into a notebook unchanged.
 
+### Planning
+
+This repository holds the Conversational Research Environment (CRE) project's code, so all of its work is CRE work and the rules below apply to all of it.
+
+- CRE work is planned on the CRE project board (overture-stack project 34). Its tickets, issues in the private `overture-stack/admin` repository, are the source of truth for that work's scope, dates and status; read one with `gh issue view <number> -R overture-stack/admin`.
+- The specs those tickets cite are in the same repository on its `CRE` branch, folder `cre/` (not on `main`). Start with `cre/AGENTS.md`: `gh api 'repos/overture-stack/admin/contents/cre/AGENTS.md?ref=CRE' -H 'Accept: application/vnd.github.raw'`. This repository is public, so don't copy planning material from there into it.
+- A pull request for CRE work names its ticket: `Part of overture-stack/admin#<issue>`, or `Closes overture-stack/admin#<issue>` when the pull request finishes it.
+- In CRE tickets, tasks are named, not numbered: don't write task IDs such as `A1-B10`; use the ticket's task name.
+- A roadmap entry covering CRE work carries a `Tickets:` line naming the CRE ticket, and leaves that work's scope and dates to the ticket.
+
 ## Extension points
 
 <!-- Where this project is meant to be extended, and how. -->
